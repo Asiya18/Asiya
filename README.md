@@ -1,11 +1,11 @@
-# Asiya
+# Ashiya
 
 <div align="center">
   <img src="banner.jpg" alt="Building better AI" width="100%">
 </div>
 <br/>
 
-# Asiya Tamboli
+# Ashiya Tamboli
 
 **AI Engineer | Agentic Systems · RAG · LLM Applications**
 
